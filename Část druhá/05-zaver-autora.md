@@ -24,4 +24,4 @@ S většinou souhlasím, jen bych ji v jednom bodě zpřesnil – a týká se to
 
 ---
 
-[← Diskuse s autorem](04-diskuse.md) · [Obsah](01-obsah.md)
+[← Diskuse s autorem](04-diskuse.md) · [Obsah](01-obsah.md) · [Část třetí →](../%C4%8C%C3%A1st%20t%C5%99et%C3%AD/00-uvodni-strana.md)

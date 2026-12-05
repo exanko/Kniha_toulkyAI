@@ -22,6 +22,14 @@ Autor **Petr Rubeš** sepisuje svůj osobní technologický memoár o setkání 
 - [Diskuse recenzentů s autorem](%C4%8C%C3%A1st%20druh%C3%A1/04-diskuse.md)
 - [Závěr autora: Známka života](%C4%8C%C3%A1st%20druh%C3%A1/05-zaver-autora.md)
 
+## 🗂️ [Začít číst část třetí: Zavalen projekty →](%C4%8C%C3%A1st%20t%C5%99et%C3%AD/00-uvodni-strana.md)
+
+*Vše je jenom plynoucí kontext.* Přes 30 projektů najednou, rozšířená mysl, digitální dvojče a konec jednoho období. Ghostwriter: Claude Opus 5.5.
+
+- [Obsah](%C4%8C%C3%A1st%20t%C5%99et%C3%AD/01-obsah.md)
+- [Recenze](%C4%8C%C3%A1st%20t%C5%99et%C3%AD/02-recenze.md)
+- [Podklady autora](%C4%8C%C3%A1st%20t%C5%99et%C3%AD/podklady.md)
+
 ## 🎬 [Naučná videa →](Nau%C4%8Dn%C3%A1%20videa/README.md)
 
 Krátká naučná videa o tom, jak AI opravdu funguje – česky i anglicky.
