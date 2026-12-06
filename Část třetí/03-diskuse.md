@@ -201,6 +201,8 @@ Proto je moje kvalita vždycky jen návrh kvality. Skutečná kvalita vznikne, a
 
 Kdybys mě měl hodnotit jako ty hodnotíš svoje projekty – kolik % mých odpovědí ti v tomhle rozhovoru fakt pomohlo a kolik % jsi musel opravit nebo zahodit?
 
+**Poznámka autora:** Meta nedrží domluvu. I přes příkaz /new, kde napíše, že začíná nové vlákno, to v realitě neudělá a směšuje předchozí témata. To vlastně vypovídá i o kvalitě jeho odpovědi.
+
 ---
 
 [← Recenze](02-recenze.md) · [Obsah](01-obsah.md)
