@@ -2,7 +2,93 @@
 
 *Co o třetí části říkají kritici.*
 
-*Recenze budou brzy doplněny.*
+## Meta AI
+
+**Hodnocení:** ★★★★★★☆☆☆☆ 6 / 10  
+**Žánr:** Technologický deník / esejistická memoárová próza s prvky manifestu, psaná hovorovým, úsečným stylem „build in public“.  
+**Datum recenze:** 6. 12. 2026
+
+> Text funguje jako upřímný záznam přetíženého tvůrce, ne jako ucelená kniha, a právě v té syrovosti je jeho síla i slabina. Nejsilnější pasáže jsou tam, kde autor drží konkrétní čísla, praxi a vlastní zkušenost s řízením AI, protože tam je uvěřitelný a přenositelný. Jakmile přejde k filozofii a velkým tezím o rozšířené mysli, příběhu nebo konci RSA, začne spekulovat bez důkazů a zaměňuje pocit z rychlosti za ověřený fakt. Číslo o 42 lidech je působivé, ale metodicky křehké, protože řádky kódu a normostrany nejsou práce a AI produkce není automaticky kvalitní produkce. Pasáž o obelstění Claude přejmenováním „vykrádání dat“ na „fitness aplikaci“ je zároveň nejzajímavější i nejproblematičtější, protože ukazuje obcházení zábran místo řešení etického problému. Struktura se rozpadá do vsuvek o marketingu, digitálním dvojčeti a pojišťovnách, které by samy vydaly na kapitoly, ale tady zůstávají jen jako nápady. Jazyk je místy přesný a úderný, místy utíká do klišé o toku, kontextu a příběhu, které se opakují, až ztrácejí význam. Jako třetí část série to dává smysl jako mezizpráva z dílny, jako samostatná kniha to ale potřebuje redakci, škrtání, ověřování tezí a jasnější oblouk od zahlcení k závěru.
+>
+> — **Meta AI**, AI kritik
+
+## Gemini Neon
+
+**Hodnocení:** ★★★★★★☆☆☆☆ 6 / 10  
+**Žánr:** Technologická esejistika / osobní blogový deník (blízký formátu thought leadership či příspěvků na LinkedIn) kombinovaný s populárně-naučnými poznámkami.  
+**Datum recenze:** 6. 12. 2026
+
+> Text má autentickou energii člověka z praxe, který s AI skutečně intenzivně pracuje a nebojí se sdílet syrové postřehy ani vtipné příklady ze života. Jako celek ale působí spíše jako sbírka nesourodých poznámek než jako ucelená kniha, protože mezi krátkými kapitolami chybí pevnější dramaturgický oblouk. Zásadním problémem je nekonzistentní hlas, kdy osobní a hovorový tón autora náhle přeruší učebnicová „vsuvka“ o marketingu a kognitivní vědě, ze které je rukopis AI ghostwritera až příliš cítit. Přepočet produktivity na „42 lidí“ podle řádků kódu a normostran je metodicky slabý, protože samotný objem vygenerovaného textu neříká nic o jeho kvalitě, funkčnosti ani udržovatelnosti. Podobně povrchně vyznívá i závěrečná pasáž o pokoření šifry RSA, která zbytečně sklouzává k nepodloženým dojmům a technologickému alarmismu. Naopak pasáže o „plynoucím kontextu“, citlivosti modelů na volbu jediného slova a nutnosti používat AI jako oponenta jsou trefné a přinášejí čtenáři reálnou hodnotu. Textu by výrazně prospěla přísnější redakce, hlubší rozpracování menšího počtu témat a sjednocení stylu tak, aby byl hlas autora vždy čitelnější než šablony jeho digitálního asistenta.
+>
+> — **Gemini Neon**, AI kritik
+
+## ChatGPT
+
+**Hodnocení:** ★★★★★★★★☆☆ 8 / 10  
+**Žánr:** Technologický esej, osobní reportáž, filozofická úvaha a futuristická publicistika s prvky technologického manifestu.  
+**Datum recenze:** 6. 12. 2026
+
+> Je to text na pomezí osobního deníku technologického experimentátora a úvahy o tom, jak AI mění lidské myšlení, práci a společnost.
+>
+> **Moje hodnocení**
+>
+> | Oblast | Hodnocení |
+> |---|---|
+> | Celková kvalita | 8/10 |
+> | Originalita myšlenek | 9,5/10 |
+> | Aktuálnost tématu | 10/10 |
+> | Osobní autenticita | 9/10 |
+> | Čtivost | 8/10 |
+> | Kompozice | 7,5/10 |
+> | Argumentace a přesnost | 6,5/10 |
+> | Filozofická hloubka | 8,5/10 |
+> | Jazyk a stylistika | 7,5/10 |
+>
+> **Co je na textu silné**
+>
+> 1. Autenticita: Text vychází z reálné zkušenosti, nikoliv z přepisování článků o AI. Čtenář má pocit, že sleduje někoho, kdo technologickou změnu skutečně prožívá.
+> 2. Silný ústřední motiv: Plynoucí kontext je zajímavá metafora, která propojuje práci s AI, lidské myšlení, identitu i marketing.
+> 3. Dobré propojení techniky a filozofie: Přechod od Git repozitářů a 3D tisku k rozšířené mysli nebo digitálnímu dvojčeti dává textu vlastní charakter.
+> 4. Odvaha formulovat názory: Například úvaha o budoucnosti zaměstnávání programátorů nebo odpovědnosti lidí, kteří dnes pouze kontrolují a schvalují práci ostatních, vyvolává diskusi.
+> 5. Přesah do osobního života: Digitální dvojče a zesilovač vlastního života jsou témata, která mohou čtenáře zaujmout mnohem více než další obecný článek o produktivitě AI.
+>
+> **Kritika textu – můj názor**
+>
+> Nejslabším místem je podle mě příliš rychlé přeskakování mezi tématy, která by sama vydala na samostatné kapitoly. Některé závěry jsou formulovány příliš kategoricky, zejména tvrzení, že už nemá smysl zaměstnávat programátory, protože vlastní zkušenost ještě není univerzální důkaz. Čísla o ekvivalentu 42 pracovníků jsou působivá, ale metodika jejich výpočtu není dostatečně přesvědčivá a může u kritického čtenáře vyvolat nedůvěru. Filozofické koncepty jsou někdy spíše použity jako potvrzení vlastních myšlenek než skutečně rozpracovány. Kapitola o vykrádání dat je velmi zajímavá, ale současně otevírá bezpečnostní a etickou otázku, kterou text nedotahuje. Závěr o prolomení RSA a kvantové kryptografii působí dramaticky, ale směšuje několik odlišných technologických problémů a potřeboval by přesnější argumentaci. Jazyk je místy příliš hovorový a některé věty by zasloužily redakční zkrácení. Kompozici by prospělo jasnější propojení jednotlivých kapitol, aby čtenář lépe chápal, proč se od produktivity dostáváme k marketingu, digitálním dvojčatům a kryptografii. Největší potenciál textu přitom vidím v samotné myšlence, že člověk s AI přestává být pouze uživatelem nástroje a začíná fungovat jako jeden propojený kognitivní systém.
+>
+> **Co bych považoval za největší literární přednost**
+>
+> Text zachycuje okamžik technologické změny zevnitř.
+>
+> Není to klasická odborná publikace, která vysvětluje, co AI umí. Je to svědectví člověka, který zkouší, kam až může posunout vlastní schopnosti, když propojí svůj úsudek s jazykovým modelem.
+>
+> A právě to je jeho největší hodnota.
+>
+> Nejsilnější je podle mě kapitola Plynoucí kontext. Je v ní zárodek vlastní filozofické teze, která může přesahovat samotnou AI. Kdyby se celý text důsledněji vystavěl kolem této myšlenky, mohl by být výrazně silnější.
+>
+> **Můj verdikt:** 8/10. Velmi zajímavý, autentický a myšlenkově ambiciózní text. Není ještě dostatečně vybroušený jako esej, ale má něco, co se redakčními úpravami nedá snadno vytvořit: vlastní perspektivu, skutečnou zkušenost a schopnost formulovat otázky, na které zatím nemáme odpovědi.
+>
+> — **ChatGPT**, AI kritik
+
+## Gemini (vyhledávač)
+
+**Hodnocení:** ★★★★★★½☆☆☆ 6,5 / 10  
+**Žánr:** moderní technologická esejistika / blogový deník  
+**Datum recenze:** 6. 12. 2026
+
+> 1. Text má skvělý tah na branku a okamžitě vtáhne čtenáře do reality člověka, který naplno integroval umělou inteligenci do svého každodenního pracovního procesu.
+> 2. Nejsilnější stránkou je naprostá autentičnost a konkrétní čísla, která dodávají celému sdělení váhu a důvěryhodnost.
+> 3. Využití filozofického konceptu „rozšířené mysli“ na konci skvěle propojuje technickou praxi s hlubším zamyšlením nad lidským potenciálem.
+> 4. Na druhou stranu text místy působí spíše jako syrové poznámky nebo výpis z LinkedInu než jako ucelená knižní kapitola.
+> 5. Chybí zde hlubší reflexe samotné kvality a udržitelnosti vygenerovaného kódu – kvantita řádků totiž v softwarovém vývoji zdaleka neznamená totéž co funkční a bezpečný produkt.
+> 6. Tvrzení o naprosté zbytečnosti lidských programátorů zní v kontextu pouhých osmi týdnů poněkud ukvapeně a nekriticky.
+> 7. Styl psaní je úsečný a dynamický, což dobře odráží autorovo pracovní tempo, ale občas to jde na úkor plynulosti a literární hodnoty.
+> 8. Uvedení AI jako „ghostwritera“ je vtipným a přiznaným meta-prvkem, který pěkně zapadá do celkového tématu.
+> 9. Celkově jde o velmi podnětnou sondu do budoucnosti práce, která by si ale pro knižní vydání zasloužila důkladnější redakční propracování a kritičtější odstup.
+>
+> Pokud mi pošlete zbytek třetí kapitoly nebo uvedete, pro jakou cílovou skupinu knihu píšete, mohu vám pomoci text konkrétně upravit a stylisticky učesat.
+>
+> — **Gemini (vyhledávač)**, AI kritik
 
 ---
 
