@@ -1,6 +1,6 @@
 # 17 · Tiskárna, co nikdo nečte / The printer nobody reads – scénář
 
-**Stav:** ✏️ text schválen, hlasy v 5 jazycích namluvené přes Namluvit; čeká se na snímky K01–K12 a klipy V1–V8
+**Stav:** ✏️ text schválen, hlasy v 5 jazycích namluvené přes Namluvit; snímky K01–K12 dodány (K12 se přegeneruje), klipy V1, V2, V4 hotové; zbývá V3, V5–V8
 
 **Postup obrazu** jako u dílu 09: klíčové snímky (obrázky) → videoklipy v Gemini/Flow → hlas z ElevenLabs → složení s popisky a ukazatelem průběhu.
 
@@ -134,7 +134,13 @@ Vertical 9:16 frame. Stylized 3D animated-film look: soft, slightly clay-like ma
 The same study and the same writer as in the attached images. Evening: the green desk lamp is on. The writer sits at the desk and carefully reads a thin folder of just a few sheets, a pencil in hand, making a small mark in the margin. Behind, the tidy boxes on the shelves and the softly glowing turquoise-cyan machines are slightly out of focus. Calm, focused mood. Vertical 9:16, no readable text.
 ```
 
-**K12 · Podpis** (scéna 8) – přilož K11
+**K12 · Podpis** (scéna 8) – první verze se nepovedla (téměř stejná jako K11, lampa splývá s kontrolním strojem). Nová verze jako detail – přilož K11 a K01:
+
+```
+Using the attached images for style, lighting and the writer, create a close-up from slightly above and to the side: the writer's hands in mustard-yellow knitted sleeves rest on the wooden desk and sign a single sheet lying on top of a thin closed folder with a fountain pen, one calm, confident stroke. The green desk lamp casts warm golden light from the left. In the softly blurred background only the turquoise-cyan printer glows faintly; no other machines in frame. Vertical 9:16, no readable text.
+```
+
+Původní prompt (nepoužit):
 
 ```
 Edit the attached image. Same scene and camera. The writer has closed the folder and signs the last sheet with a fountain pen, calm and confident. The turquoise-cyan printer in the background has gone quiet, glowing softly. Warm, golden lamplight. Vertical 9:16, no readable text.
@@ -155,7 +161,7 @@ Do každého promptu patří závěr: *No dialogue, no voiceover, no music, no o
 | V5 | K07 → K08 | The writer raises the heavy stamp above the giant stack, hesitates, slowly lowers it and sets it down unused beside the stack, then stands upright and crosses the arms, looking up at the stack. Low camera, slow and thoughtful. |
 | V6 | K09 → K10 | The conveyor runs: sheets glide under the glowing scanning lenses; orange-glowing sheets are pushed off into the small tray; in a time-lapse the towering stacks shrink and the paper ends up in tidy boxes on the shelves. The writer picks one orange sheet from the tray, relieved. |
 | V7 | K11 | The writer reads the thin folder carefully, turns a page, pauses, and makes a small pencil mark in the margin. Lamp light, very calm, static camera with a slight slow push-in. |
-| V8 | K11 → K12 | The writer closes the folder, takes a fountain pen and signs the last sheet with a calm, confident stroke, then leans back; in the background the turquoise-cyan printer dims to a soft glow. Warm lamplight, static camera. |
+| V8 | K12 (nový) | Close-up: the fountain pen moves across the sheet in one calm, confident signature; the hand lifts the pen and closes the folder; in the blurred background the turquoise-cyan printer dims to a soft glow. Warm lamplight, static camera, slow gentle push-in. |
 
 ## Složení
 
