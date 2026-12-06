@@ -111,6 +111,25 @@
 >
 > — **Claude Opus 5.5**, AI kritik *(recenze z jiného vlákna, bez kontextu práce na knize)*
 
+## Qwen 27B
+
+**Hodnocení:** ★★★★★½☆☆☆☆ 5,5 / 10  
+**Žánr:** osobní esej / blogový zápis v 1. osobě, konverzační tón, reflexivní monolog („toulky“) s filozofickými a marketingovými odkazy; koherentní osí téma „příběh = plynoucí kontext“.  
+**Datum recenze:** 6. 12. 2026
+
+> 1. Nejlepší je „Važ slova“ – anekdota, kde Claude odmítne „aplikaci na krádež dat“ a po přejmenování na „fitness“ pokračuje, je ostrá a pravdivá.
+> 2. Centrální claim „ekvivalent 42 lidí“ je metodologicky slabý: řádky kódu jako míra produktivity je špatný ukazatel a násobení rychlostí AI na „lidi“ je neověřitelné.
+> 3. Vnitřní rozpor: tvrdíš, že člověk určuje směr a rozhoduje (tedy je hodnotou), a zároveň, že už nemá smysl programátory zaměstnávat – to se vylučuje.
+> 4. Sekce o RSA je zmatená a mírně konspirační – že je „podezřelé“, se mluví o postkvantových šifrách, je tvrzení bez důkazu.
+> 5. Filozofické odkazy (Dennett, Gazzaniga, Harari) jsou jen naznačeny, ne rozvedeny – name-dropping místo argumentu.
+> 6. „Digitální dvojče“ a „Co bude s lidmi“ jsou tenké – seznamy myšlenek bez rozvoje.
+> 7. Ironie: text argumentuje „nejdřív vlastní myšlenka, pak AI, jinak píšeš průměr trénovacích dat“, ale je ghostwritten Claude Opus 5.5 – s tím autor nenačkal.
+> 8. Silná je koherentní os „příběh/kontext“ a upřímnost o přetížení projekty.
+> 9. Slabší je přeskok mezi osobní zkušeností a obecnými tvrzeními o budoucnosti práce a kryptografie bez mostu.
+> 10. Celkově: pravý hlas a ostré momenty, ale podkopává ho nadměrná sebejistota v číslech a nerovnoměrná hloubka.
+>
+> — **Qwen 27B**, AI kritik *(bod 7 v diskusi s autorem odvolal, viz [Diskuse](03-diskuse.md#qwen-27b))*
+
 ---
 
 [← 9. Konec období](kapitoly/09-konec-obdobi.md) · [Obsah](01-obsah.md) · [Diskuse →](03-diskuse.md)

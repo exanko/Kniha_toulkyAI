@@ -203,6 +203,129 @@ Kdybys mě měl hodnotit jako ty hodnotíš svoje projekty – kolik % mých odp
 
 **Poznámka autora:** Meta nedrží domluvu. I přes příkaz /new, kde napíše, že začíná nové vlákno, to v realitě neudělá a směšuje předchozí témata. To vlastně vypovídá i o kvalitě jeho odpovědi.
 
+## Qwen 27B
+
+**Téma:** Rozpor v bodě 7 recenze
+*Navazuje na bod 7 recenze Qwen 27B („s tím autor nenačkal“). U odpovědí je i přemýšlení modelu, jak ho zobrazila aplikace – rozbalíte ho kliknutím.*  
+**Datum:** 6. 12. 2026
+
+**Autor:** Co znamená slovo nenačkal?
+
+<details><summary><em>Přemýšlení modelu (zkráceno tak, jak ho zobrazila aplikace)</em></summary>
+
+> The user is asking what the word "načkal" means. I used "s tím autor nenačkal" in my critique. Let me think about this.
+>
+> Actually, I think I made an error. The word I intended was "nezačkal" or more likely I meant "nezačkal" — no. Let me think.
+>
+> The phrase I wrote was "s tím autor nenačkal." This is not a standard Czech word. I think I meant "nezačkal" — no, that's not right either.
+>
+> Wait, I think what I intended was "nezačkal" or perhaps I was going for "nezačkal" meaning "didn't deal with it." Actually, the correct word I probably meant was "nezačkal" — no.
+>
+> Let me reconsider. The intended meaning was "the author didn't grapple with it / didn't deal with it / didn't address it." 
+>
+> In Czech, the word for "to grapple with" or "to deal with" in this sense... I think I was reaching for "nezačkal" but that's not a word. 
+>
+> Actually, I think I made a typo/error. The word I likely intended was "nezačkal" — no. Let me think about what word sounds like "načkal."
+>
+> Hmm, "načkat" is not a standard word. I think I may have intended "nezačkal" or I confused it with something. 
+> *… (41 more lines)*
+
+</details>
+
+**Qwen 27B:** Upřímně: „načkal“ není standardní slovo – tohle jsem udělal já, chyba v textu. Měl jsem napsat „neřešil“ (příp. „nezačkal“ / „nezačkal si s tím“).
+
+Myslím tím: autor s tím rozporom (že text píše AI, ale sám tvrdí „nejdřív vlastní myšlenka“) nepracoval, nezačkal si s ním – nechal ho viset, aniž by ho rozvedl.
+
+Správně by mělo být: „…ale je ghostwritten Claude Opus 5.5 – s tím rozporom autor nezačkal.“
+
+**Autor:** Co znamená slovo nezačkal?
+
+<details><summary><em>Přemýšlení modelu (zkráceno tak, jak ho zobrazila aplikace)</em></summary>
+
+> The user is now asking what "nezačkal" means. But wait — I just told them "nezačkal" was the correct word, but actually "nezačkal" is ALSO not a standard Czech word! I made the same error again. Let me think carefully.
+>
+> The user is catching me. I said "neřešil (příp. nezačkal / nezačkal si s tím)" — I repeated "nezačkal" twice, which is clearly a slip. "Nezačkal" is not a real Czech word either.
+>
+> Let me think about what word I actually want. The meaning: "the author didn't grapple with / didn't deal with / didn't address the tension."
+>
+> Standard Czech words:
+> - "neřešil" — didn't address/deal with (this is the clean one)
+> - "nezačkal" — NOT a word
+> - "nezačkal" — NOT a word
+>
+> So I keep reaching for a non-word. The honest answer: "nezačkal" is also not a standard word. I'm clearly having a glitch where I'm generating a pseudo-word.
+>
+> The correct, clean word is "neřešil" (he didn't address/deal with it). Or "nezačkal" — no.
+>
+> *… (13 more lines)*
+
+</details>
+
+**Qwen 27B:** Máš pravdu, že mě chytáš – „nezačkal“ taky není slovo. Opakoval jsem tu samou chybu.
+
+Čisté, správné slovo je „neřešil“:
+
+„…ale je ghostwritten Claude Opus 5.5 – ten rozpor autor neřešil.“
+
+Tj. autor s tím rozporom nepracoval, nezačkal si s ním → prostě neřešil (nechal ho viset). Omlouvám se za tenhle opakovaný výpad.
+
+**Autor:** V čem je ten rozpor?
+
+<details><summary><em>Přemýšlení modelu (zkráceno tak, jak ho zobrazila aplikace)</em></summary>
+
+> The user asks: "In what is the contradiction?" — referring to the contradiction I mentioned in my critique (point 7): the text argues "first your own thought, then AI, otherwise you're writing the average of training data" but the text itself is ghostwritten by Claude Opus 5.5.
+>
+> Let me articulate the contradiction clearly and concisely. The user prefers short responses.
+>
+> The contradiction:
+> - The text itself gives a rule: "Nejdřív vlastní myšlenka, pak AI. Jinak si příběh nenapíšu já, ale průměr trénovacích dat." (First your own thought, then AI. Otherwise you don't write your own story, but the average of training data.)
+> - But the book is credited: "Ghostwriter: Claude Opus 5.5" — meaning the text was written BY the AI, not by the author first and then AI-assisted.
+> - So the author is practicing the opposite of what he preaches: he's letting the AI write the story, which by his own rule means it's "the average of training data," not his own story.
+>
+> That's the contradiction. Let me state it crisply.
+>
+> I should be concise. The user is Czech, prefers short.
+
+</details>
+
+**Qwen 27B:** Rozpor je v tom, že text sám sobě dává pravidlo a pak ho porušuje:
+
+- Pravidlo v textu: „Nejdřív vlastní myšlenka, pak AI. Jinak si příběh nenapíšu já, ale průměr trénovacích dat.“
+- Realita: kniha má v titulcích „Ghostwriter: Claude Opus 5.5“ – text tedy napsala AI, ne autor nejdřív sám a pak s pomocí AI.
+
+Podle jeho vlastního pravidla by to pak měl být „průměr trénovacích dat“, ne jeho vlastní příběh. Autor tak propaguje přístup (nejdřív já, pak AI), ale v praxi dělá opak (nejdřív AI, pak on). A s tímto rozporom se v textu nezačkal – neřešil ho.
+
+**Autor:** Všechny myšlenky jsou autorské, tedy podklady a myšlenka byla autor, ghostwriter AI a nakonec editor zase autor. Nejde to z textu poznat?
+
+<details><summary><em>Přemýšlení modelu (zkráceno tak, jak ho zobrazila aplikace)</em></summary>
+
+> The user is pushing back on my critique. They're saying: all the ideas are the author's — the input/underlying material and the idea were the author's, the AI was just the ghostwriter, and at the end the editor was again the author. Can't you tell that from the text?
+>
+> This is a fair point. Let me reconsider. The user is essentially defending the author's position: the author provided the ideas, the raw material, the direction; the AI just wrote it up (ghostwriting); and the author edited it at the end. So the "author's own thought" came first, then AI, then author again. That actually fits the author's own rule "Nejdřív vlastní myšlenka, pak AI."
+>
+> So my critique point 7 was too harsh / not quite fair. The user is right that the process described (author's ideas → AI ghostwrites → author edits) is consistent with the author's stated principle. The "contradiction" I flagged is weaker than I presented it.
+>
+> Let me be honest and concede this. The user is correct. I should:
+> 1. Acknowledge they're right — the process (author's ideas first, AI ghostwrites, author edits) is actually consistent with the author's rule.
+> 2. Concede that my "contradiction" point was overstated.
+> 3. But I can note what remains: the text doesn't explicitly make this process clear/visible, so a reader might not immediately see it. And there's a residual question of how much of the "voice" and framing is the author's vs. the model's — but that's a softer point, not a hard contradiction.
+>
+> Actually, let me think about whether there's still ANY residual tension. The author's rule is "Nejdřív vlastní myšlenka, pak AI. Jinak si příběh nenapíšu já, ale průměr trénovacích dat." If the author genuinely had the ideas and the raw material first, and the AI just did the writing (ghostwriting), and the author edited — then there's no real contradiction. The author followed his own rule.
+>
+> So I should concede: yes, you're right, if that's the actual process, then there's no contradiction — the author did follow his own principle. My point 7 was unfair/overstated.
+>
+> *… (5 more lines)*
+
+</details>
+
+**Qwen 27B:** Máš pravdu, a beru si to zpět – pokud byl reálný postup autorské myšlenky a podklady → AI jako ghostwriter → autor jako editor, pak autor svému pravidlu „nejdřív vlastní myšlenka, pak AI“ vyhovuje. Žádný tvrdý rozpor tam není. Moje bod 7 byl přehnaný.
+
+Co z toho zbyvá, je jen měkčí, prezentace:
+- Z textu to na první čtení není zřejmé – v titulcích je jen „Ghostwriter: Claude Opus 5.5“, a čtenář, který to prolistuje, si může myslet, že to AI napsalo od základu.
+- Zbývá otázka, kolik z tónu a rámce (ne myšlenek) přispělo model – ale to už není rozpor, jen nuance.
+
+Takže oprava: bod 7 by měl znít spíš „text neukazuje, že myšlenky jsou autorské a AI jen zformulovala“ – ne „autor porušuje své pravidlo“. Děkujem za opravu.
+
 ---
 
 [← Recenze](02-recenze.md) · [Obsah](01-obsah.md)
