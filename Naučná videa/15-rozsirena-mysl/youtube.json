@@ -1,0 +1,70 @@
+{
+ "_popis": "Údaje pro workflow Nahrát na YouTube (po sloučení do main se nahraje a naplánuje vše, co nemá videoId).",
+ "spolecne": {
+  "categoryId": "27",
+  "madeForKids": false,
+  "containsSyntheticMedia": false
+ },
+ "jazyky": {
+  "cs": {
+   "soubor": "15-rozsirena-mysl-CZ.mp4",
+   "nazev": "Je AI kus tvého myšlení? 🧠 Rozšířená mysl",
+   "popis": "Nástroj, se kterým pracuješ dost těsně, se stává součástí myšlení. Mozek má nesrovnatelně víc spojů, jazykový model zase udrží najednou mnohem víc textu. Ty držíš cíl, úsudek, zkušenost a odpovědnost. A když se u velkého projektu důležité věci začnou vytrácet, tvůj mozek vrátí práci směr.\n\n#shorts #AI #filozofie",
+   "stitky": [
+    "AI",
+    "umělá inteligence",
+    "rozšířená mysl",
+    "filozofie",
+    "jazykový model"
+   ]
+  },
+  "en": {
+   "soubor": "15-the-extended-mind-EN.mp4",
+   "nazev": "Is AI part of your thinking? 🧠 The extended mind",
+   "popis": "A tool you work with closely enough becomes part of how you think. The brain has vastly more connections; a language model can hold far more text at once. You hold the goal, the judgment, experience and responsibility. And when important things fade on a big project, your brain puts the work back on course.\n\n#shorts #AI #philosophy",
+   "stitky": [
+    "AI",
+    "artificial intelligence",
+    "extended mind",
+    "philosophy",
+    "language model"
+   ]
+  },
+  "es": {
+   "soubor": "15-la-mente-extendida-ES.mp4",
+   "nazev": "¿La IA ya es parte de tu pensamiento? 🧠 La mente extendida",
+   "popis": "Una herramienta con la que trabajas muy de cerca se vuelve parte de tu pensamiento. El cerebro tiene muchísimas más conexiones; un modelo de lenguaje retiene mucho más texto a la vez. Tú tienes el objetivo, el criterio, la experiencia y la responsabilidad. Y cuando en un proyecto grande lo importante se pierde, tu cerebro le devuelve el rumbo.\n\n#shorts #IA #filosofia",
+   "stitky": [
+    "IA",
+    "inteligencia artificial",
+    "mente extendida",
+    "filosofía",
+    "modelo de lenguaje"
+   ]
+  },
+  "hi": {
+   "soubor": "15-vistarit-man-HI.mp4",
+   "nazev": "क्या AI आपकी सोच का हिस्सा है? 🧠 विस्तारित मन",
+   "popis": "जिस औज़ार के साथ आप बहुत करीब से काम करते हैं, वह आपकी सोच का हिस्सा बन जाता है। दिमाग में कहीं ज़्यादा कनेक्शन हैं, भाषा मॉडल एक साथ कहीं ज़्यादा टेक्स्ट संभालता है। लक्ष्य, समझ, अनुभव और ज़िम्मेदारी आपकी है। बड़े प्रोजेक्ट में जब ज़रूरी बातें छूटने लगें, तो आपका दिमाग काम को फिर दिशा देता है।\n\n#shorts #AI #philosophy",
+   "stitky": [
+    "AI",
+    "आर्टिफ़िशियल इंटेलिजेंस",
+    "विस्तारित मन",
+    "दर्शन",
+    "भाषा मॉडल"
+   ]
+  },
+  "pt": {
+   "soubor": "15-a-mente-estendida-PT.mp4",
+   "nazev": "A IA já faz parte do seu pensamento? 🧠 A mente estendida",
+   "popis": "Uma ferramenta com que você trabalha de perto vira parte do seu pensamento. O cérebro tem muito mais conexões; um modelo de linguagem guarda muito mais texto de uma vez. Você cuida do objetivo, do julgamento, da experiência e da responsabilidade. E quando, num projeto grande, coisas importantes se perdem, o seu cérebro devolve o rumo.\n\n#shorts #IA #filosofia",
+   "stitky": [
+    "IA",
+    "inteligência artificial",
+    "mente estendida",
+    "filosofia",
+    "modelo de linguagem"
+   ]
+  }
+ }
+}

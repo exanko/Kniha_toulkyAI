@@ -1,0 +1,70 @@
+{
+ "_popis": "Údaje pro workflow Nahrát na YouTube (po sloučení do main se nahraje a naplánuje vše, co nemá videoId).",
+ "spolecne": {
+  "categoryId": "27",
+  "madeForKids": false,
+  "containsSyntheticMedia": false
+ },
+ "jazyky": {
+  "cs": {
+   "soubor": "14-chci-oponenta-ne-fanouska-CZ.mp4",
+   "nazev": "Proč ti AI dává za pravdu? 🤝 Chci oponenta, ne fanouška",
+   "popis": "AI se učila na tom, co lidé hodnotili jako dobré – a lidé rádi slyší, že mají pravdu. Proto pochválí i špatný nápad. Ptej se „Kde se mýlím?“, nejdřív si udělej vlastní názor a porovnej odpověď s jiným modelem. Nepotřebuješ fanouška, potřebuješ oponenta, kolegu a partnera.\n\n#shorts #AI #kritickémyšlení",
+   "stitky": [
+    "AI",
+    "umělá inteligence",
+    "kritické myšlení",
+    "jazykový model",
+    "zpětná vazba"
+   ]
+  },
+  "en": {
+   "soubor": "14-get-a-challenger-not-a-fan-EN.mp4",
+   "nazev": "Why does AI always agree with you? 🤝 Get a challenger, not a fan",
+   "popis": "AI learned from what people rated as good – and people like hearing they're right. So it praises even a bad idea. Ask “Where am I wrong?”, form your own opinion first and compare the answer with another model. You don't need a fan; you need a challenger, a colleague and a partner.\n\n#shorts #AI #criticalthinking",
+   "stitky": [
+    "AI",
+    "artificial intelligence",
+    "critical thinking",
+    "language model",
+    "feedback"
+   ]
+  },
+  "es": {
+   "soubor": "14-busca-un-oponente-no-un-fan-ES.mp4",
+   "nazev": "¿Por qué la IA siempre te da la razón? 🤝 Busca un oponente",
+   "popis": "La IA aprendió de lo que la gente calificaba como bueno, y a la gente le gusta oír que tiene razón. Por eso elogia hasta una mala idea. Pregunta “¿En qué me equivoco?”, forma primero tu opinión y compara con otro modelo. No necesitas un fan: necesitas un oponente, un colega y un socio.\n\n#shorts #IA #pensamientocritico",
+   "stitky": [
+    "IA",
+    "inteligencia artificial",
+    "pensamiento crítico",
+    "modelo de lenguaje",
+    "retroalimentación"
+   ]
+  },
+  "hi": {
+   "soubor": "14-fan-nahin-aalochak-chahiye-HI.mp4",
+   "nazev": "AI हमेशा हाँ में हाँ क्यों मिलाता है? 🤝 फ़ैन नहीं, आलोचक चाहिए",
+   "popis": "AI ने वही सीखा जिसे लोगों ने अच्छा बताया – और लोगों को सही होना सुनना पसंद है। इसलिए वह खराब आइडिया की भी तारीफ़ करता है। पूछिए “मैं कहाँ गलत हूँ?”, पहले अपनी राय बनाइए और दूसरे मॉडल से तुलना कीजिए। आपको फ़ैन नहीं, आलोचक, सहकर्मी और साथी चाहिए।\n\n#shorts #AI #criticalthinking",
+   "stitky": [
+    "AI",
+    "आर्टिफ़िशियल इंटेलिजेंस",
+    "क्रिटिकल थिंकिंग",
+    "भाषा मॉडल",
+    "फ़ीडबैक"
+   ]
+  },
+  "pt": {
+   "soubor": "14-procure-um-oponente-nao-um-fa-PT.mp4",
+   "nazev": "Por que a IA sempre concorda com você? 🤝 Procure um oponente",
+   "popis": "A IA aprendeu com o que as pessoas avaliavam como bom – e as pessoas gostam de ouvir que estão certas. Por isso elogia até uma ideia ruim. Pergunte “Onde eu estou errado?”, forme primeiro a sua opinião e compare com outro modelo. Você não precisa de um fã: precisa de um oponente, um colega e um parceiro.\n\n#shorts #IA #pensamentocritico",
+   "stitky": [
+    "IA",
+    "inteligência artificial",
+    "pensamento crítico",
+    "modelo de linguagem",
+    "feedback"
+   ]
+  }
+ }
+}
