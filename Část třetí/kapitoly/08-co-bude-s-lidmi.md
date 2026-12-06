@@ -6,7 +6,7 @@ Co bude z lidí s razítkem, když sami práci nevytvoří? Myslím ty, bez kter
 
 Pořádnou odpovědnost nenesou ani dnes. Snaží se ji smluvně přenést na zákazníka – a zákazník vůči nim ve smlouvě penále nastavené nemá. Pokud i oni začnou používat AI, celý systém nemá smysl.
 
-Důležité tak bude ručení. Pojišťovna?
+Důležité tak bude ručení. Nebude všechno řešit pojišťovna? AI zákazníka vytvoří projekt, AI pojišťovny posoudí a podle toho se za něj zaručí.
 
 ---
 
