@@ -6,7 +6,7 @@ Pokud je příběh konzistentní, je i uvěřitelný.
 
 Snažíš se ostatním vysvětlit pokrok, ale nechtějí nebo neumí nad tím přemýšlet. Je to moc informací. Běžní lidé bez technického vzdělání to nevezmou jako nástroj – hned ho nechají přemýšlet za sebe, aniž by znali kontext.
 
-Výsledkem pak není pokrok, ale halucinace. Příběh, který se vydal špatnou cestou.
+Výsledkem pak není pokrok, ale halucinace. Příběh, který se vydal špatnou cestou. Točí se v kruzích.
 
 ---
 
