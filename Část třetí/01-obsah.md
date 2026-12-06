@@ -12,6 +12,7 @@
 - [9. Konec období](kapitoly/09-konec-obdobi.md)
 - [Recenze](02-recenze.md)
 - [Diskuse recenzentů s autorem](03-diskuse.md)
+- [Závěr autora](04-zaver-autora.md)
 - [Podklady autora](podklady.md)
 
 ---

@@ -326,6 +326,62 @@ Co z toho zbyvá, je jen měkčí, prezentace:
 
 Takže oprava: bod 7 by měl znít spíš „text neukazuje, že myšlenky jsou autorské a AI jen zformulovala“ – ne „autor porušuje své pravidlo“. Děkujem za opravu.
 
+## Fable 5.2
+
+**Téma:** Jak ověřit prolomení RSA?
+*Navazuje na bod 7 recenze Fable 5.2, podle kterého kapitola 9 stojí na „mluví se“, „přišlo mi to podezřelé“ a názoru jednoho známého. Zdroje v závorkách jsou ty, které Fable uvedl; jde o jeho tvrzení.*  
+**Datum:** 6. 12. 2026
+
+**Autor:** K bodu 7. To se lehce říká, že? Pokud se nyní tvrdí, že AI za týden řeší matematické problémy, které člověk řešil 50 let. Samotnému člověku trvá týdny jen ověřit řešení navržené AI. U šifer drží výpočetní výkon jen pár subjektů. Ti navíc tvrdí, že mají pokročilejší AI modely, než dávají dostupně. Jak bych měl prolomení RSA nebo kvantového šifrování ověřit? Jak mohu ověřit překonání matematických výzev, když nové objevy přichází rychleji, než je člověk stačí objevovat?
+
+**Fable 5.2:** Máte pravdu v tom, že sám člověk dnes většinu nových výsledků neověří. Jenže zrovna prolomení RSA je výjimka: je to jedno z nejsnáze ověřitelných tvrzení vůbec.
+
+### Jak ověřit prolomení RSA
+
+Faktorizace je asymetrická: najít prvočinitele je extrémně těžké, ale zkontrolovat je znamená jedno násobení, které zvládne váš notebook za milisekundu. K tomu nepotřebujete výpočetní výkon velkých hráčů ani jejich neveřejné modely.
+
+- Veřejné výzvy existují od roku 1991: z 54 čísel RSA Laboratories je rozloženo 26 nejmenších a RSA-1024 i RSA-2048 jsou stále otevřené. *(hackernoon)*
+- Veřejný rekord je 896 bitů z 19. září 2026. To je skutečný posun s pomocí AI, ale sám autor rekordu napsal, že nasazených klíčů RSA-2048 se netýká. *(hackernoon)* *(fourweekmba)*
+- Ověřená ukázka rozkladu 2048bitového modulu veřejně neexistuje. Kdo tvrdí opak, stačí ho požádat o dva činitele. *(yourstory)*
+
+### Co se v posledních dnech stalo podle veřejných zdrojů
+
+Vaše pozorování, že se řeč stočila od RSA k postkvantovým šifrám, bylo přesné. Má ale doložené vysvětlení:
+
+- Fáma běžela na X dva týdny, nejmenovala autora a příspěvky se neshodly ani na cíli: jednou eliptické křivky, jindy mřížky, jindy faktorizace. *(hackernoon)*
+- Studie Anthropicu z 30. listopadu se podle titulku Tom's Hardware týká teoretických útoků na postkvantové algoritmy a RSA nechává netknuté. *(tomshardware)*
+- Bitcoin spadl o 12 % po varování NSA, přestože úřady zdůraznily, že bezprostřední plošná hrozba nenastala. *(ibtimes)*
+- Zdroje nejsou jednotné: šéf Cloudflare vyzval, ať lidé považují systémy s RSA a eliptickými křivkami za zasažené. To je ale doporučení k opatrnosti, ne důkaz prolomení. *(Gizmodo)*
+
+### Jak ověřovat matematiku obecně
+
+Tady je váš argument silnější, protože důkaz na stovky stran sám nepřečtete. Řešení ale není věřit. Řešení je přesunout ověření na stroj: důkaz zapsaný ve formálním jazyce (například Lean) zkontroluje malé důvěryhodné jádro mechanicky, ať ho napsal člověk, nebo AI. Čím rychleji AI objevuje, tím víc platí, že výsledek bez strojově ověřitelného certifikátu je zatím jen tvrzení.
+
+### Co ověřit nejde
+
+Tajné prolomení, které si někdo nechá pro sebe, neověříte vy ani nikdo jiný. Z toho ale plyne „nevím“, ne „asi je to pravda“. Jednat můžete i bez ověření: přejít na hybridní postkvantové schéma, zkrátit životnost klíčů a monitorovat, což sám v textu navrhujete.
+
+### Zpět k bodu 7
+
+Nekritizoval jsem, že jste RSA neprolomil sám. Kritizoval jsem, že text přechází od „přišlo mi to podezřelé“ a „známý je přesvědčen“ rovnou k závěru. Poctivější a silnější verze kapitoly by řekla: činitele nikdo neukázal, takže to nevím, a proto se chovám, jako by to prolomitelné bylo. Navíc tím sám předvedete rozdíl mezi plynulým a pravdivým příběhem, o kterém píšete.
+
+**Autor:** Víš, co by prolomení RSA v tuto chvíli znamenalo? Není naprosto jasné, že by pro všechny a toho, co to dokázal, bylo lepší tuto skutečnost zamlčet? Tvrzení přítele, kterému věřím, je uvedeno jako jeho tvrzení. To ověří pouze čas.
+
+**Fable 5.2:** V jednom vám dávám za pravdu a v jednom ne.
+
+Tvrzení přítele. Ano, je v textu uvedeno jako jeho přesvědčení, to jsem vám vytkl příliš paušálně. Problém je až v další větě, „To koreluje s tím…“. Tou se k tvrzení přidáváte vy jako autor. A jeho důvěryhodnost dokládáte množstvím práce, kterou vygeneroval, což s kryptografií nesouvisí.
+
+Zamlčení. Motiv mlčet existuje a má historický precedens: prolomení Enigmy se tajilo desítky let. „Naprosto jasné“ to ale není, a už vůbec ne „pro všechny“:
+
+- Trvalé utajení je výhodné jen pro toho, kdo chce číst cizí komunikaci. Pro všechny ostatní je to nejhorší varianta, protože dál chrání data něčím, co nefunguje.
+- Dočasné utajení je něco jiného. Je to běžná koordinovaná disklozura: detaily se drží, dokud svět nepřejde na jiné šifry, a pak se zveřejní.
+- Laboratoř se stovkami lidí, auditory a regulátory udrží tajemství hůř než zpravodajská služba v roce 1940.
+- Komerční firma má silný motiv výsledek ukázat. Podle jednoho tržního komentáře akcie Anthropicu po zveřejnění výzkumu vyskočily nad cenu z IPO. *(investinglive)*
+
+Co z toho plyne. Veřejně viditelné chování z posledních dnů sedí na obě hypotézy. Urychlení přechodu na postkvantové šifry a varování bez detailů vypadají stejně, ať někdo něco ví, nebo se jen opatrně připravuje. Zvenku to nerozlišíte vy ani já. Hypotéza tajného prolomení je z principu nevyvratitelná: žádný důkaz ji nevyloučí, protože chybějící důkaz si vysvětlí utajením. Proto je „nevím“ jediná poctivá pozice a „ověří to čas“ je správný závěr.
+
+Pro knihu. Tohle, co jste teď napsal, je lepší než to, co je v kapitole 9. Argument „kdo by to dokázal, měl by důvod mlčet, takže to nemohu ověřit a musím se chovat, jako by se to stalo“ je obhajitelný a čtenář ho může sledovat. V textu je místo něj jen podezření a přítel. Dopište ho tam a bod 7 mé kritiky z velké části padá.
+
 ---
 
-[← Recenze](02-recenze.md) · [Obsah](01-obsah.md)
+[← Recenze](02-recenze.md) · [Obsah](01-obsah.md) · [Závěr autora →](04-zaver-autora.md)
