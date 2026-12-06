@@ -6,7 +6,7 @@ Obor to tak opravdu dělá – a stojí to na tom, že příběh je základ:
 
 - **Narativní identita** (Dan McAdams): své „já“ si skládáme jako příběh z minulosti a očekávaných budoucností. Dennett mluví o já jako o „těžišti příběhu“ – užitečné fikci, ne věci.
 - **Mozek jako vypravěč** (Gazzaniga): pacienti s rozděleným mozkem ukázali, že levá hemisféra si okamžitě vymyslí smysluplné vysvětlení i pro činy, jejichž skutečnou příčinu nezná. Udržuje příběh v chodu – jako v záblesku na sirce.
-- **Sdílené příběhy** (Harari): peníze, firmy a národy existují jen proto, že stejnému příběhu věří hodně lidí najednou.
+- **Sdílené příběhy** (Harari): peníze, firmy a národy existují jen proto, že stejnému příběhu věří hodně lidí najednou. Bitcoin a akcie jsou tomu důkazem.
 
 V marketingu:
 
