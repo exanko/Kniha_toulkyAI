@@ -8,7 +8,7 @@ Za mě mi tedy pro budoucnost nezbývá nic jiného, než že AI triggruju na ud
 
 Mluvil jsem s člověkem, o kterém vím, že je také všestranný odborník. Ten je přesvědčen, že RSA a další šifry jsou v tuto chvíli již pokořeny. Za poslední dva měsíce také vygeneroval tolik práce, že jsme ji spolu za hodinu ani nestihli celou probrat a sdílet všechny naše poznatky.
 
-To koreluje s tím, jak AI logaritmicky rychle řeší matematické problémy – a lidé to ani nestíhají ověřovat.
+To koreluje s tím, jak AI exponenciálně rychle řeší matematické problémy – a lidé to ani nestíhají ověřovat.
 
 AI dělá tolik práce, že si toho lidé nestíhají všímat. Ani odborníci už nestíhají sledovat, kam se pokrok posunul. Co bude dál?
 
