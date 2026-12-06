@@ -6,7 +6,7 @@ Podklad z [takeout.google.com](https://takeout.google.com), k tomu nějaké wear
 
 Když budeš před nějakým významným rozhodnutím – třeba ve městě potřebuješ na velkou – koukneš do mobilu a uvidíš pravděpodobnost, jestli to stihneš domů, nebo ne. A váhy, které ti navrhnou, jak situaci řešit.
 
-Zlepšování v čemkoli: virtuální dvojče dělá to stejné co ty, k tomu simulace, a hodnotí odchylku. Vše simuluje třeba 1000×, pak navrhne rozhodovací váhy pro zlepšení v reálném světě. Řídit se jimi můžeme, nebo nemusíme. Rozhodnutí ale můžeme vrátit zpátky do stroje a pokračovat v cyklu zlepšení.
+Zlepšování v čemkoli: virtuální dvojče dělá to stejné co ty, k tomu dělá na každý případ simulace, a hodnotí odchylku. Vše simuluje třeba 1000×, pak navrhne rozhodovací váhy pro zlepšení v reálném světě. Řídit se jimi můžeme, nebo nemusíme. Rozhodnutí ale můžeme vrátit zpátky do stroje a pokračovat v cyklu zlepšení.
 
 <p align="center"><img src="../obrazky/digitalni-dvojce.png" alt="Diagram smyčky reálný člověk – mobil a wearables – digitální mozek: sběr dat, uložení, přenos, analýza, změna parametrů, simulace, vyhodnocení, uložení výsledků, přenos parametrů zpět a úpravy v reálném světě" width="100%"></p>
 
