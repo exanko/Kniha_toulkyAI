@@ -7,7 +7,7 @@ Ve filozofii se tomu říká **rozšířená mysl** (Clark & Chalmers, 1998): n�
 Jak to dělení v praxi vypadá – nebo jak má vypadat:
 
 - **Člověk:** cíle, úsudek, co je důležité, zkušenost z reálného světa, odpovědnost za rozhodnutí.
-- **LLM:** externí pracovní paměť a šíře znalostí. Udrží v kontextu celý dokument, kód nebo smlouvu, kterou v hlavě neudržíte, "vidí vše najednou". Rychle prohledá různé oblasti tématiky oblasti.
+- **LLM:** externí pracovní paměť a šíře znalostí. Udrží v kontextu celý dokument, kód nebo smlouvu, kterou v hlavě neudržíte, „vidí vše najednou“. Rychle prohledá různé oblasti tématiky oblasti.
 
 Expert s LLM tak může pracovat s mnohem větším objemem materiálu, aniž by ztratil svou hloubku.
 

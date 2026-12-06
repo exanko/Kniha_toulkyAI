@@ -9,7 +9,7 @@ Nedávno jsem dělal firemní prezentaci, a to jen nad firemními projekty, kter
 
 *Odhad: kód 10–25 řádků za hodinu, text 1–2 normostrany za hodinu, video 8–16 hodin.*
 
-Což je obdivuhodné. A v tuhle chvíli už pro mě opravdu nemá smysl zaměstnávat programátory. Myšlenka dělat s někým hiring rok ho zaškolovat mi v denšní době přijde úplně absurdní.
+Což je obdivuhodné. A v tuhle chvíli už pro mě opravdu nemá smysl zaměstnávat programátory. Myšlenka dělat s někým hiring, rok ho zaškolovat, mi v dnešní době přijde úplně absurdní.
 
 Obdivuhodné je i to, že firemní projekty byly jen dvě třetiny všech mých projektů. Celkem je to tedy práce desítek lidí.
 
