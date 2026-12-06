@@ -90,6 +90,27 @@
 >
 > — **Gemini (vyhledávač)**, AI kritik
 
+## Claude Opus 5.5
+
+**Hodnocení:** ★★★★★☆☆☆☆☆ 5 / 10  
+**Žánr:** Je to osobní technologický esej ve formě deníkových zápisků. Míchá memoár, populární filozofii a styl postů na LinkedInu. Odstavce jsou krátké, body heslovité, objevují se aforismy („Vše je jenom plynoucí kontext.“) a hovorový jazyk („dobrej“, „triggruju“, „seknul se“). Žánrově má blíž k blogu nebo newsletteru než ke knize.  
+**Datum recenze:** 6. 12. 2026
+
+> 1. Největší silou textu je autenticita: autor píše z vlastní zkušenosti, uvádí konkrétní čísla a nebojí se provokovat.
+> 2. Nejlepší je pasáž o tvorbě příběhu s AI („chci oponenta, ne fanouška“, „plynulý příběh ještě není pravdivý příběh“), protože je praktická a dala by se na ní postavit celá kniha.
+> 3. Text ale tuto zásadu sám nedodržuje: kapitola 9 stojí na doslechu o pokoření RSA bez jediného zdroje a míchá kvantové a postkvantové šifry, takže předvádí přesně ten konzistentní, ale neověřený příběh, před kterým varuje.
+> 4. Stejně vratký je výpočet „až 42 lidí“, protože řádky kódu a normostrany měří objem, ne hodnotu, a u 4 600 normostran za osm týdnů se nabízí otázka, kdo je stihl přečíst a zkontrolovat.
+> 5. Z toho autor příliš rychle vyvozuje, že nemá smysl zaměstnávat programátory, a přitom o tři kapitoly dál sám řeší, kdo ponese za práci AI odpovědnost.
+> 6. Kapitola „Važ slova“ má zajímavou pointu, že jedno slovo změní, jak model úlohu chápe, jenže je podaná jako návod na obejití ochrany přejmenováním na „fitness aplikaci“, i když stačilo záměr vlastnit svá data pojmenovat poctivě hned od začátku.
+> 7. Kapitoly 7 a 8 působí nedokončeně: první je jen seznam čtyř hesel, druhá řada otázek, na které se autor ani nepokusí odpovědět.
+> 8. Odkazy na Clarka a Chalmerse, McAdamse či Gazzanigu dodávají textu váhu, ale srovnání typu „mozek je 1000× větší než LLM“ jsou spíš efektní než přesná.
+> 9. Jazyk by potřeboval redakci, protože hovorové „větší jak“, anglicismy jako „dělat hiring“ a nejasné obrazy („jako v záblesku na sirce“) oslabují jinak dobré myšlenky.
+> 10. Jako upřímný zápisník z první vlny práce s AI agenty to hodnotu má, ale knihou se to stane, až autor uvede u čísel kontext, víc ověřuje a své úvahy dotáhne do konce.
+>
+> Pro férovost: jako ghostwriter je uveden Claude Opus 5.5, tedy stejný model, jakým jsem já, a proto jsem se snažil hodnotit bez shovívavosti.
+>
+> — **Claude Opus 5.5**, AI kritik *(recenze z jiného vlákna, bez kontextu práce na knize)*
+
 ---
 
 [← 9. Konec období](kapitoly/09-konec-obdobi.md) · [Obsah](01-obsah.md) · [Diskuse →](03-diskuse.md)
