@@ -1,70 +1,95 @@
 {
- "_popis": "Údaje pro workflow Nahrát na YouTube (po sloučení do main se nahraje a naplánuje vše, co nemá videoId).",
- "spolecne": {
-  "categoryId": "27",
-  "madeForKids": false,
-  "containsSyntheticMedia": false
- },
- "jazyky": {
-  "cs": {
-   "soubor": "16-kdo-pise-tvuj-pribeh-CZ.mp4",
-   "nazev": "Kdo je autorem tvého příběhu? 📖 Marketing a AI",
-   "popis": "Každý si o sobě vypráví příběh. Dobrý marketing ho hledá a produkt do něj zasadí jako další kapitolu – nekupuješ vrtačku, ale díru ve zdi. Horší marketing příběh vyrobí: vytvoří problém, aby ti prodal řešení. A AI dnes umí přečíst miliony příběhů naráz a každému vyprávět ten jeho.\n\n#shorts #AI #marketing",
-   "stitky": [
-    "AI",
-    "umělá inteligence",
-    "marketing",
-    "příběh",
-    "manipulace"
-   ]
+  "_popis": "Údaje pro workflow Nahrát na YouTube (po sloučení do main se nahraje a naplánuje vše, co nemá videoId).",
+  "spolecne": {
+    "categoryId": "27",
+    "madeForKids": false,
+    "containsSyntheticMedia": false
   },
-  "en": {
-   "soubor": "16-whos-writing-your-story-EN.mp4",
-   "nazev": "Who's writing your story? 📖 Marketing and AI",
-   "popis": "Each of us tells ourselves a story. Good marketing looks for it and fits the product in as the next chapter – you're not buying a drill, you're buying a hole in the wall. Worse marketing makes one up: it creates a problem to sell you the solution. And AI can now read millions of stories at once and tell each person their own.\n\n#shorts #AI #marketing",
-   "stitky": [
-    "AI",
-    "artificial intelligence",
-    "marketing",
-    "storytelling",
-    "manipulation"
-   ]
-  },
-  "es": {
-   "soubor": "16-quien-escribe-tu-historia-ES.mp4",
-   "nazev": "¿Quién escribe tu historia? 📖 Marketing e IA",
-   "popis": "Cada uno se cuenta una historia. El buen marketing la busca y mete el producto como el siguiente capítulo: no compras un taladro, compras un agujero en la pared. El mal marketing la fabrica: crea un problema para venderte la solución. Y hoy la IA puede leer millones de historias a la vez y contarle a cada quien la suya.\n\n#shorts #IA #marketing",
-   "stitky": [
-    "IA",
-    "inteligencia artificial",
-    "marketing",
-    "storytelling",
-    "manipulación"
-   ]
-  },
-  "hi": {
-   "soubor": "16-aapki-kahani-kaun-likh-raha-hai-HI.mp4",
-   "nazev": "आपकी कहानी कौन लिख रहा है? 📖 मार्केटिंग और AI",
-   "popis": "हम सब अपनी एक कहानी सुनाते हैं। अच्छी मार्केटिंग उसे ढूँढती है और प्रोडक्ट को अगले अध्याय की तरह जोड़ती है – आप ड्रिल नहीं, दीवार में छेद खरीदते हैं। खराब मार्केटिंग कहानी गढ़ती है: समस्या पैदा करती है ताकि समाधान बेच सके। और आज AI एक साथ लाखों कहानियाँ पढ़कर हर किसी को उसकी अपनी सुना सकता है।\n\n#shorts #AI #marketing",
-   "stitky": [
-    "AI",
-    "आर्टिफ़िशियल इंटेलिजेंस",
-    "मार्केटिंग",
-    "कहानी",
-    "मैनिपुलेशन"
-   ]
-  },
-  "pt": {
-   "soubor": "16-quem-escreve-a-sua-historia-PT.mp4",
-   "nazev": "Quem escreve a sua história? 📖 Marketing e IA",
-   "popis": "Cada um conta uma história sobre si. O bom marketing procura essa história e encaixa o produto como o próximo capítulo: você não compra uma furadeira, compra um furo na parede. O mau marketing fabrica a história: cria um problema para te vender a solução. E hoje a IA lê milhões de histórias de uma vez e conta para cada um a sua.\n\n#shorts #IA #marketing",
-   "stitky": [
-    "IA",
-    "inteligência artificial",
-    "marketing",
-    "storytelling",
-    "manipulação"
-   ]
+  "jazyky": {
+    "cs": {
+      "soubor": "16-kdo-pise-tvuj-pribeh-CZ.mp4",
+      "nazev": "Kdo je autorem tvého příběhu? 📖 Marketing a AI",
+      "popis": "Každý si o sobě vypráví příběh. Dobrý marketing ho hledá a produkt do něj zasadí jako další kapitolu – nekupuješ vrtačku, ale díru ve zdi. Horší marketing příběh vyrobí: vytvoří problém, aby ti prodal řešení. A AI dnes umí přečíst miliony příběhů naráz a každému vyprávět ten jeho.\n\n#shorts #AI #marketing",
+      "stitky": [
+        "AI",
+        "umělá inteligence",
+        "marketing",
+        "příběh",
+        "manipulace"
+      ],
+      "zverejneni": "2026-12-09T18:00+01:00",
+      "videoId": "SLJj-C7i3bQ",
+      "url": "https://www.youtube.com/shorts/SLJj-C7i3bQ",
+      "nahrano": "2026-12-06",
+      "playlist": "PLNpxYtAHyLcE"
+    },
+    "en": {
+      "soubor": "16-whos-writing-your-story-EN.mp4",
+      "nazev": "Who's writing your story? 📖 Marketing and AI",
+      "popis": "Each of us tells ourselves a story. Good marketing looks for it and fits the product in as the next chapter – you're not buying a drill, you're buying a hole in the wall. Worse marketing makes one up: it creates a problem to sell you the solution. And AI can now read millions of stories at once and tell each person their own.\n\n#shorts #AI #marketing",
+      "stitky": [
+        "AI",
+        "artificial intelligence",
+        "marketing",
+        "storytelling",
+        "manipulation"
+      ],
+      "zverejneni": "2026-12-09T12:00-05:00",
+      "videoId": "E4Wd4In7JWs",
+      "url": "https://www.youtube.com/shorts/E4Wd4In7JWs",
+      "nahrano": "2026-12-06",
+      "playlist": "PLVOwx6a35k64"
+    },
+    "es": {
+      "soubor": "16-quien-escribe-tu-historia-ES.mp4",
+      "nazev": "¿Quién escribe tu historia? 📖 Marketing e IA",
+      "popis": "Cada uno se cuenta una historia. El buen marketing la busca y mete el producto como el siguiente capítulo: no compras un taladro, compras un agujero en la pared. El mal marketing la fabrica: crea un problema para venderte la solución. Y hoy la IA puede leer millones de historias a la vez y contarle a cada quien la suya.\n\n#shorts #IA #marketing",
+      "stitky": [
+        "IA",
+        "inteligencia artificial",
+        "marketing",
+        "storytelling",
+        "manipulación"
+      ],
+      "zverejneni": "2026-12-09T18:00-06:00",
+      "videoId": "lbV2XKly7FA",
+      "url": "https://www.youtube.com/shorts/lbV2XKly7FA",
+      "nahrano": "2026-12-06",
+      "playlist": "PLey5e-5qs38Y"
+    },
+    "hi": {
+      "soubor": "16-aapki-kahani-kaun-likh-raha-hai-HI.mp4",
+      "nazev": "आपकी कहानी कौन लिख रहा है? 📖 मार्केटिंग और AI",
+      "popis": "हम सब अपनी एक कहानी सुनाते हैं। अच्छी मार्केटिंग उसे ढूँढती है और प्रोडक्ट को अगले अध्याय की तरह जोड़ती है – आप ड्रिल नहीं, दीवार में छेद खरीदते हैं। खराब मार्केटिंग कहानी गढ़ती है: समस्या पैदा करती है ताकि समाधान बेच सके। और आज AI एक साथ लाखों कहानियाँ पढ़कर हर किसी को उसकी अपनी सुना सकता है।\n\n#shorts #AI #marketing",
+      "stitky": [
+        "AI",
+        "आर्टिफ़िशियल इंटेलिजेंस",
+        "मार्केटिंग",
+        "कहानी",
+        "मैनिपुलेशन"
+      ],
+      "zverejneni": "2026-12-10T18:00+05:30",
+      "videoId": "n1EEuoZPH2k",
+      "url": "https://www.youtube.com/shorts/n1EEuoZPH2k",
+      "nahrano": "2026-12-06",
+      "playlist": "PLGM_GEl_OKnE"
+    },
+    "pt": {
+      "soubor": "16-quem-escreve-a-sua-historia-PT.mp4",
+      "nazev": "Quem escreve a sua história? 📖 Marketing e IA",
+      "popis": "Cada um conta uma história sobre si. O bom marketing procura essa história e encaixa o produto como o próximo capítulo: você não compra uma furadeira, compra um furo na parede. O mau marketing fabrica a história: cria um problema para te vender a solução. E hoje a IA lê milhões de histórias de uma vez e conta para cada um a sua.\n\n#shorts #IA #marketing",
+      "stitky": [
+        "IA",
+        "inteligência artificial",
+        "marketing",
+        "storytelling",
+        "manipulação"
+      ],
+      "zverejneni": "2026-12-09T18:00-03:00",
+      "videoId": "rBE1AhpSLwY",
+      "url": "https://www.youtube.com/shorts/rBE1AhpSLwY",
+      "nahrano": "2026-12-06",
+      "playlist": "PLHxugCKbRb9o"
+    }
   }
- }
 }
