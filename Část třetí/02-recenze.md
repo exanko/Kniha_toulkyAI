@@ -92,4 +92,4 @@
 
 ---
 
-[← 9. Konec období](kapitoly/09-konec-obdobi.md) · [Obsah](01-obsah.md)
+[← 9. Konec období](kapitoly/09-konec-obdobi.md) · [Obsah](01-obsah.md) · [Diskuse →](03-diskuse.md)

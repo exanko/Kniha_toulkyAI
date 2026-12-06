@@ -28,6 +28,7 @@ Autor **Petr Rubeš** sepisuje svůj osobní technologický memoár o setkání 
 
 - [Obsah](%C4%8C%C3%A1st%20t%C5%99et%C3%AD/01-obsah.md)
 - [Recenze](%C4%8C%C3%A1st%20t%C5%99et%C3%AD/02-recenze.md)
+- [Diskuse](%C4%8C%C3%A1st%20t%C5%99et%C3%AD/03-diskuse.md)
 - [Podklady autora](%C4%8C%C3%A1st%20t%C5%99et%C3%AD/podklady.md)
 
 ## 🎬 [Naučná videa →](Nau%C4%8Dn%C3%A1%20videa/README.md)

@@ -11,6 +11,7 @@
 - [8. Co bude s lidmi](kapitoly/08-co-bude-s-lidmi.md)
 - [9. Konec období](kapitoly/09-konec-obdobi.md)
 - [Recenze](02-recenze.md)
+- [Diskuse recenzentů s autorem](03-diskuse.md)
 - [Podklady autora](podklady.md)
 
 ---
