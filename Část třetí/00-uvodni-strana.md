@@ -16,6 +16,8 @@
 
 **Ghostwriter:** *Claude Opus 5.5*
 
+**Editor:** *Petr Rubeš*
+
 2026
 
 <br>
