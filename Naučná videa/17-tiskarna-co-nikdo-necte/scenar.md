@@ -1,6 +1,6 @@
 # 17 · Tiskárna, co nikdo nečte / The printer nobody reads – scénář
 
-**Stav:** ✏️ návrh – čeká na schválení textu, pak snímky K01–K12, klipy V1–V8 a hlasy v 5 jazycích
+**Stav:** ✏️ text schválen, hlasy v 5 jazycích namluvené přes Namluvit; čeká se na snímky K01–K12 a klipy V1–V8
 
 **Postup obrazu** jako u dílu 09: klíčové snímky (obrázky) → videoklipy v Gemini/Flow → hlas z ElevenLabs → složení s popisky a ukazatelem průběhu.
 
@@ -13,113 +13,13 @@
 - Text napsala AI, ale podepisuješ ho ty – odpovědnost zůstává tobě.
 - **Řešení:** nech stroj kontrolovat stroj (testy, kontrolní výpočty, druhý model) a to podstatné si přečti sám (čísla, rozhodnutí, cokoli, pod co se podepíšeš).
 
-**Pointa:** Tisknout umí AI. Číst a ručit musíš ty.
+**Pointa:** Tisknout umí AI. Ručíš stále ty.
 
 **Vychází z:** [Část druhá, kap. 1 Nikdo to nečte](../../Část%20druhá/kapitoly/01-nikdo-to-necte.md) a [Část třetí, kap. 2 Až 42 lidí](../../Část%20třetí/kapitoly/02-az-42-lidi.md) a [kap. 9 Konec období](../../Část%20třetí/kapitoly/09-konec-obdobi.md) („lidé nestíhají ověřovat“); na stejnou otázku se ptali i recenzenti třetího dílu (kdo ty stránky ověřil?).
 
 ## Mluvený text
 
-Do ElevenLabs jde jen text z bloku – scény jsou oddělené prázdným řádkem.
-
-### 🇨🇿 Česky
-
-```
-Dřív jsi napsal pár stránek za den. A každou sis přečetl.
-
-Pak přišla AI. Stiskneš tlačítko a tiskne. Za hodinu víc, než jsi dřív napsal za měsíc.
-
-Stránek přibývá rychleji, než je kdokoli stihne přečíst. A lidé stejně chtějí jen krátkou odpověď.
-
-Někde v tom stohu je chyba. A zní stejně přesvědčivě jako všechno ostatní.
-
-A pak máš ten stoh podepsat. Text napsala AI, ale odpovědnost je pořád tvoje.
-
-Nech stroj kontrolovat stroj. Testy, kontrolní výpočty, druhý model. Ať chyby vyplavou samy.
-
-A to podstatné si přečti sám. Čísla, rozhodnutí, všechno, pod co se podepíšeš.
-
-Tisknout umí AI. Číst a ručit musíš ty.
-```
-
-### 🇬🇧 English
-
-```
-You used to write a few pages a day. And you read every one of them.
-
-Then AI came along. You press a button and it prints. In an hour, more than you used to write in a month.
-
-Pages pile up faster than anyone can read them. And people just want a short answer anyway.
-
-Somewhere in that stack there's a mistake. And it sounds just as convincing as everything else.
-
-And then you're supposed to sign the stack. AI wrote the text, but the responsibility is still yours.
-
-Let a machine check the machine. Tests, control calculations, a second model. Let the mistakes surface on their own.
-
-And read what matters yourself. The numbers, the decisions, everything you put your name to.
-
-AI can print. Reading it and vouching for it is your job.
-```
-
-### 🇪🇸 Español
-
-```
-Antes escribías unas pocas páginas al día. Y leías cada una.
-
-Luego llegó la IA. Aprietas un botón y imprime. En una hora, más de lo que antes escribías en un mes.
-
-Las páginas se acumulan más rápido de lo que nadie puede leerlas. Y la gente, de todos modos, solo quiere una respuesta corta.
-
-En algún lugar de esa pila hay un error. Y suena tan convincente como todo lo demás.
-
-Y luego te toca firmar la pila. El texto lo escribió la IA, pero la responsabilidad sigue siendo tuya.
-
-Deja que una máquina revise a la máquina. Pruebas, cálculos de control, un segundo modelo. Que los errores salgan solos a la superficie.
-
-Y lo importante, léelo tú. Los números, las decisiones, todo lo que vas a firmar.
-
-Imprimir lo hace la IA. Leer y responder por ello te toca a ti.
-```
-
-### 🇮🇳 हिन्दी
-
-```
-पहले आप दिन में कुछ ही पन्ने लिखते थे। और हर पन्ना खुद पढ़ते थे।
-
-फिर एआई आया। आप बटन दबाते हैं और वह छापने लगता है। एक घंटे में उतना, जितना आप पहले एक महीने में लिखते थे।
-
-पन्ने इतनी तेज़ी से बढ़ते हैं कि कोई उन्हें पढ़ नहीं पाता। और वैसे भी लोग बस छोटा-सा जवाब चाहते हैं।
-
-उस ढेर में कहीं एक गलती है। और वह बाकी सब जितनी ही भरोसेमंद लगती है।
-
-और फिर आपको उस ढेर पर दस्तख़त करने हैं। टेक्स्ट एआई ने लिखा, लेकिन ज़िम्मेदारी अब भी आपकी है।
-
-मशीन की जाँच मशीन से करवाइए। टेस्ट, कंट्रोल कैलकुलेशन, दूसरा मॉडल। गलतियाँ खुद सामने आ जाएँ।
-
-और जो ज़रूरी है, वह खुद पढ़िए। आँकड़े, फ़ैसले, हर वह चीज़ जिस पर आपका नाम होगा।
-
-छापना एआई का काम है। पढ़ना और उसकी ज़िम्मेदारी लेना आपका।
-```
-
-### 🇧🇷 Português
-
-```
-Antes você escrevia algumas páginas por dia. E lia cada uma delas.
-
-Aí chegou a IA. Você aperta um botão e ela imprime. Em uma hora, mais do que você escrevia em um mês.
-
-As páginas se acumulam mais rápido do que qualquer pessoa consegue ler. E, no fim, as pessoas só querem uma resposta curta.
-
-Em algum lugar dessa pilha tem um erro. E ele soa tão convincente quanto todo o resto.
-
-E aí você tem que assinar a pilha. Quem escreveu o texto foi a IA, mas a responsabilidade continua sendo sua.
-
-Deixe uma máquina conferir a máquina. Testes, cálculos de controle, um segundo modelo. Que os erros apareçam sozinhos.
-
-E o que importa, leia você mesmo. Os números, as decisões, tudo o que vai levar a sua assinatura.
-
-Imprimir, a IA faz. Ler e responder por isso é com você.
-```
+Texty pro hlas jsou v [`texty.md`](texty.md) (finální znění autora z 6. 12. 2026, česky + 4 překlady).
 
 ## Popisky v obraze
 
@@ -127,14 +27,14 @@ Krátké popisky přes video (Inter, záře, ukazatel průběhu); hlavní bíle,
 
 | Scéna | 🇨🇿 | 🇬🇧 |
 |---|---|---|
-| 1 | Pár stránek denně · každou sis přečetl | A few pages a day · you read every one |
+| 1 | Pár stránek denně · každou sis přečetl a promyslel | A few pages a day · read and thought over |
 | 2 | AI = tiskárna · hodina > měsíc | AI = a printer · an hour > a month |
 | 3 | Nikdo to nestíhá číst · chtějí krátkou odpověď | Nobody can keep up · they want a short answer |
 | 4 | Někde je chyba · zní přesvědčivě | There's a mistake · it sounds convincing |
-| 5 | Podpis je tvůj · odpovědnost taky | The signature is yours · so is the responsibility |
-| 6 | Stroj kontroluje stroj · testy, výpočty, druhý model | A machine checks the machine · tests, calculations, a second model |
+| 5 | Podepíšeš, co jsi nečetl · chybu pak těžko najdeš | You sign what you haven't read · the mistake is hard to find later |
+| 6 | Aspoň stroj kontroluje stroj · testy, výpočty, druhý model | A machine checks the machine · tests, calculations, a second model |
 | 7 | To podstatné čti sám · čísla, rozhodnutí, podpis | Read what matters · numbers, decisions, signature |
-| 8 | AI tiskne · ty čteš a ručíš | AI prints · you read and vouch |
+| 8 | AI tiskne · ručíš ty | AI prints · you vouch |
 
 ## Klíčové snímky – prompty pro generování obrázků
 
