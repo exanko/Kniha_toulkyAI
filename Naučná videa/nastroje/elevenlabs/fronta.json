@@ -1,4 +1,95 @@
 {
-  "ulohy": [],
-  "_spusteni": "2026-11-22 00:10 – nové díly 10–13 v 5 jazycích"
+  "ulohy": [
+    {
+      "jazyk": "cs",
+      "text": "Naučná videa/14-oponent-ne-fanousek/texty.md",
+      "sekce": "cs",
+      "vystup": "Naučná videa/14-oponent-ne-fanousek/zvuk/hlas-CZ.mp3"
+    },
+    {
+      "jazyk": "en",
+      "text": "Naučná videa/14-oponent-ne-fanousek/texty.md",
+      "sekce": "en",
+      "vystup": "Naučná videa/14-oponent-ne-fanousek/zvuk/voice-EN.mp3"
+    },
+    {
+      "jazyk": "es",
+      "text": "Naučná videa/14-oponent-ne-fanousek/texty.md",
+      "sekce": "es",
+      "vystup": "Naučná videa/14-oponent-ne-fanousek/zvuk/voz-ES.mp3"
+    },
+    {
+      "jazyk": "hi",
+      "text": "Naučná videa/14-oponent-ne-fanousek/texty.md",
+      "sekce": "hi",
+      "vystup": "Naučná videa/14-oponent-ne-fanousek/zvuk/awaz-HI.mp3"
+    },
+    {
+      "jazyk": "pt",
+      "text": "Naučná videa/14-oponent-ne-fanousek/texty.md",
+      "sekce": "pt",
+      "vystup": "Naučná videa/14-oponent-ne-fanousek/zvuk/voz-PT.mp3"
+    },
+    {
+      "jazyk": "cs",
+      "text": "Naučná videa/15-rozsirena-mysl/texty.md",
+      "sekce": "cs",
+      "vystup": "Naučná videa/15-rozsirena-mysl/zvuk/hlas-CZ.mp3"
+    },
+    {
+      "jazyk": "en",
+      "text": "Naučná videa/15-rozsirena-mysl/texty.md",
+      "sekce": "en",
+      "vystup": "Naučná videa/15-rozsirena-mysl/zvuk/voice-EN.mp3"
+    },
+    {
+      "jazyk": "es",
+      "text": "Naučná videa/15-rozsirena-mysl/texty.md",
+      "sekce": "es",
+      "vystup": "Naučná videa/15-rozsirena-mysl/zvuk/voz-ES.mp3"
+    },
+    {
+      "jazyk": "hi",
+      "text": "Naučná videa/15-rozsirena-mysl/texty.md",
+      "sekce": "hi",
+      "vystup": "Naučná videa/15-rozsirena-mysl/zvuk/awaz-HI.mp3"
+    },
+    {
+      "jazyk": "pt",
+      "text": "Naučná videa/15-rozsirena-mysl/texty.md",
+      "sekce": "pt",
+      "vystup": "Naučná videa/15-rozsirena-mysl/zvuk/voz-PT.mp3"
+    },
+    {
+      "jazyk": "cs",
+      "text": "Naučná videa/16-kdo-pise-tvuj-pribeh/texty.md",
+      "sekce": "cs",
+      "vystup": "Naučná videa/16-kdo-pise-tvuj-pribeh/zvuk/hlas-CZ.mp3"
+    },
+    {
+      "jazyk": "en",
+      "text": "Naučná videa/16-kdo-pise-tvuj-pribeh/texty.md",
+      "sekce": "en",
+      "vystup": "Naučná videa/16-kdo-pise-tvuj-pribeh/zvuk/voice-EN.mp3"
+    },
+    {
+      "jazyk": "es",
+      "text": "Naučná videa/16-kdo-pise-tvuj-pribeh/texty.md",
+      "sekce": "es",
+      "vystup": "Naučná videa/16-kdo-pise-tvuj-pribeh/zvuk/voz-ES.mp3"
+    },
+    {
+      "jazyk": "hi",
+      "text": "Naučná videa/16-kdo-pise-tvuj-pribeh/texty.md",
+      "sekce": "hi",
+      "vystup": "Naučná videa/16-kdo-pise-tvuj-pribeh/zvuk/awaz-HI.mp3"
+    },
+    {
+      "jazyk": "pt",
+      "text": "Naučná videa/16-kdo-pise-tvuj-pribeh/texty.md",
+      "sekce": "pt",
+      "vystup": "Naučná videa/16-kdo-pise-tvuj-pribeh/zvuk/voz-PT.mp3"
+    }
+  ],
+  "_spusteni": "2026-12-06 – díly 14–16 v 5 jazycích"
 }
