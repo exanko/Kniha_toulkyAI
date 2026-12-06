@@ -10,7 +10,7 @@ Mluvil jsem s člověkem, o kterém vím, že je také všestranný odborník. T
 
 To koreluje s tím, jak AI logaritmicky rychle řeší matematické problémy – a lidé to ani nestíhají ověřovat.
 
-AI dělá tolik práce, že si toho lidé nestíhají všímat. Ani odborníci už nestíhají sledovat, kam se pokrok posunul.
+AI dělá tolik práce, že si toho lidé nestíhají všímat. Ani odborníci už nestíhají sledovat, kam se pokrok posunul. Co bude dál?
 
 ---
 
