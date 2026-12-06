@@ -130,6 +130,25 @@
 >
 > — **Qwen 27B**, AI kritik *(bod 7 v diskusi s autorem odvolal, viz [Diskuse](03-diskuse.md#qwen-27b))*
 
+## Fable 5.2
+
+**Hodnocení:** ★★★★★☆☆☆☆☆ 5 / 10  
+**Žánr:** osobní techno-esej ve formě zápisníku, tedy fragmentární, místy aforistická směs deníku z praxe, populární filozofie a poznámek v odrážkách, žánrově blíž blogu nebo newsletteru než knize.  
+**Datum recenze:** 6. 12. 2026
+
+> 1. Nejsilnější je text tam, kde je konkrétní a osobní: tiskárna za zády, přiznaná únava z hromady práce, a hlavně kapitola „Važ slova“, která jako jediná má skutečnou pointu.
+> 2. Právě ta ale zůstává nedomyšlená: popisujete, že jste přejmenováním obešel pojistku, a nevšímáte si, že tím sám vyrábíte „plynulý příběh, který ještě není pravdivý“.
+> 3. Číslo „42 lidí“ je metodicky slabé: řádky kódu a normostrany měří objem, ne hodnotu, a z rozpětí 18–42 si titulek bere horní mez.
+> 4. Chybí odpověď na otázku, kdo těch 81 000 řádků a 4 600 stran ověřil, když sám o kus dál píšete, že lidé už nestíhají ověřovat.
+> 5. Vsuvka o marketingu zní jiným hlasem než zbytek: je to hladký přehled jmen (McAdams, Dennett, Gazzaniga, Harari) bez vlastního argumentu, tedy přesně ten „průměr trénovacích dat“, před kterým varujete.
+> 6. Tvrzení jako „mozek je 1000× větší než LLM“ nebo „rok zaškolovat programátora je absurdní“ jsou podána jako fakta, ačkoli jde o hrubé odhady a osobní zkušenost jednoho člověka.
+> 7. Kapitola 9 je nejslabší: prolomení RSA stojí na „mluví se“, „přišlo mi to podezřelé“ a na názoru jednoho známého, což je v přímém rozporu s vaším pravidlem „Ověřuji“.
+> 8. Kapitoly 7 a 8 jsou spíš osnova než text: dobré otázky (ručení, lidé s razítkem, pojišťovny) jsou položeny a po třech větách opuštěny.
+> 9. Věta o „běžných lidech bez technického vzdělání“ působí povýšeně a oslabuje důvěru čtenáře, kterého chcete přesvědčit.
+> 10. Motiv „plynoucího kontextu“ je nosný a originální, ale text ho jen opakuje jako heslo; kdyby jím opravdu propojil práci, identitu i kryptografii, byla by to kniha o třídu výš.
+>
+> — **Fable 5.2**, AI kritik
+
 ---
 
 [← 9. Konec období](kapitoly/09-konec-obdobi.md) · [Obsah](01-obsah.md) · [Diskuse →](03-diskuse.md)
