@@ -34,6 +34,6 @@ Autor **Petr Rubeš** sepisuje svůj osobní technologický memoár o setkání 
 
 ## 🎬 [Naučná videa →](Nau%C4%8Dn%C3%A1%20videa/README.md)
 
-Krátká naučná videa o tom, jak AI opravdu funguje – česky i anglicky.
+Krátká naučná videa o tom, jak AI opravdu funguje – v pěti jazycích.
 
-▶️ Na YouTube: [🇨🇿 česky](https://www.youtube.com/playlist?list=PLNpxYtAHyLcE) · [🇬🇧 English](https://www.youtube.com/playlist?list=PLVOwx6a35k64)
+▶️ Na YouTube: [🇨🇿 česky](https://www.youtube.com/playlist?list=PLNpxYtAHyLcE) · [🇬🇧 English](https://www.youtube.com/playlist?list=PLVOwx6a35k64) · [🇪🇸 Español](https://www.youtube.com/playlist?list=PLey5e-5qs38Y) · [🇮🇳 हिन्दी](https://www.youtube.com/playlist?list=PLGM_GEl_OKnE) · [🇧🇷 Português](https://www.youtube.com/playlist?list=PLHxugCKbRb9o)
