@@ -52,7 +52,7 @@ Napiš text pro všech pět jazyků do `Naučná videa/NN-nazev/texty.md`: nadpi
 
 ## 6. Render
 
-`python3 zdroj/build.py` – vyrenderuje scény obou jazyků, z nahrávky vystřihne úseky podle `casovani.json` a složí výsledná MP4. Trvá několik minut: spouštěj na pozadí (`nohup … &`) a čekej na hotovo. Pak `prepis.py` na hotové video jako kontrola a pár snímků přes `ffmpeg -ss`.
+`python3 zdroj/build.py` – vyrenderuje scény obou jazyků, z nahrávky vystřihne úseky podle `casovani.json` a složí výsledná MP4. **Dojezd hlasu:** konec řeči z časů písmen ElevenLabs je dřív, než slovo dozní (koncové -c, -š) – úsek se proto stříhá s dojezdem až 0,35 s, ne do další věty (od 10. 12. 2026 v `engine.py` i v `17/zdroj/make.py`; díly 10–16 mají starý střih a zůstávají, jak jsou). Při kontrole hotového videa poslouchej hlavně konce scén. Trvá několik minut: spouštěj na pozadí (`nohup … &`) a čekej na hotovo. Pak `prepis.py` na hotové video jako kontrola a pár snímků přes `ffmpeg -ss`.
 
 ## 7. Repo a předání
 
