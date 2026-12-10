@@ -24,7 +24,7 @@
 
 ## Soubory
 
-`scenar.md` scénář a prompty pro snímky a klipy · `texty.md` mluvené texty pro workflow Namluvit · `obrazky/` klíčové snímky K01–K12 · `klipy/` videoklipy V1–V8 (vodorovné pokusy `*-horizontalni.mp4` se nepoužívají) · `zvuk/` nahrávky z ElevenLabs s časy písmen · `zdroj/make.py` složení (`preview`, `build`, `nahled`) · `zdroj/casovani.json` časování řeči
+`scenar.md` scénář a prompty pro snímky a klipy · `texty.md` mluvené texty pro workflow Namluvit · `obrazky/` klíčové snímky K01–K12 · `klipy/` videoklipy V1–V8 · `zvuk/` nahrávky z ElevenLabs s časy písmen · `zdroj/make.py` složení (`preview`, `build`, `nahled`) · `zdroj/casovani.json` časování řeči
 
 ---
 

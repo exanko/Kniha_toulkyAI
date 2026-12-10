@@ -24,7 +24,7 @@ Autor **Petr Rubeš** sepisuje svůj osobní technologický memoár o setkání 
 
 ## 🗂️ [Začít číst část třetí: Zavalen projekty →](%C4%8C%C3%A1st%20t%C5%99et%C3%AD/00-uvodni-strana.md)
 
-*Vše je jenom plynoucí kontext.* Přes 30 projektů najednou, rozšířená mysl, digitální dvojče a konec jednoho období. Ghostwriter: Claude Opus 5.5.
+*Vše je jenom plynoucí kontext.* Přes 30 projektů za 8 týdnů, rozšířená mysl, digitální dvojče a konec jednoho období. Ghostwriter: Claude Opus 5.5, editor: Petr Rubeš.
 
 - [Obsah](%C4%8C%C3%A1st%20t%C5%99et%C3%AD/01-obsah.md)
 - [Recenze](%C4%8C%C3%A1st%20t%C5%99et%C3%AD/02-recenze.md)
