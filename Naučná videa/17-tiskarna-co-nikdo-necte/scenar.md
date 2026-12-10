@@ -1,6 +1,6 @@
 # 17 · Tiskárna, co nikdo nečte / The printer nobody reads – scénář
 
-**Stav:** ✏️ text schválen, hlasy v 5 jazycích namluvené přes Namluvit; snímky K01–K12 dodány (K12 nová verze, původní v K12-puvodni.jpg; K04 s návštěvníkem ponechán), klipy V1, V2, V4 hotové; V3, V5, V6 na výšku dodány (vodorovné zálohy `*-horizontalni.mp4`); V3 má v 7.–8. s prolínačku do koncového snímku – při skládání střih; zbývá V7, V8
+**Stav:** ✅ hotovo – složeno 10. 12. 2026 v 5 jazycích (V3 se střihem 6,8–8,3 s, V8 úsek 1,0–6,8 s)
 
 **Postup obrazu** jako u dílu 09: klíčové snímky (obrázky) → videoklipy v Gemini/Flow → hlas z ElevenLabs → složení s popisky a ukazatelem průběhu.
 

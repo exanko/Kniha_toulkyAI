@@ -106,7 +106,10 @@ def build(outdir,seg,src,out,nscenes,make="make.py"):
             v=f"{L}_scene{i}.mp4"
             dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",v],cwd=outdir))
             a=f"{L}_a{i}.wav"
-            subprocess.run(["ffmpeg","-y","-v","error","-i",src[L],"-af",f"atrim=start={b-0.03}:end={e+0.08},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st={e-b+0.06}:d=0.05,adelay=320|320,apad=whole_dur={dur}","-ar","48000","-ac","2",a],cwd=outdir,check=True)
+            # konec řeči z časování písmen bývá dřív, než slovo doznívá (koncové -c, -š…) – dojezd až 0,35 s, ne do další scény
+            nb=seg[L][i+1][0] if i+1<len(seg[L]) else e+1.0
+            e2=min(e+0.35,nb-0.06,b-0.03+dur-0.32-0.05)
+            subprocess.run(["ffmpeg","-y","-v","error","-i",src[L],"-af",f"atrim=start={b-0.03}:end={e2},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st={e2-b-0.05}:d=0.08,adelay=320|320,apad=whole_dur={dur}","-ar","48000","-ac","2",a],cwd=outdir,check=True)
             parts.append((v,a))
         open(f"{outdir}/{L}_v.txt","w").write("".join(f"file '{v}'\n" for v,_ in parts))
         open(f"{outdir}/{L}_a.txt","w").write("".join(f"file '{a}'\n" for _,a in parts))

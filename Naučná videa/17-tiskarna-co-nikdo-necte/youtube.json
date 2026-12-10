@@ -1,0 +1,70 @@
+{
+ "_popis": "Údaje pro workflow Nahrát na YouTube (po sloučení do main se nahraje a naplánuje vše, co nemá videoId).",
+ "spolecne": {
+  "categoryId": "27",
+  "madeForKids": false,
+  "containsSyntheticMedia": false
+ },
+ "jazyky": {
+  "cs": {
+   "soubor": "17-tiskarna-co-nikdo-necte-CZ.mp4",
+   "nazev": "Tiskárna, co nikdo nečte 🖨️ Kdo ručí za text od AI?",
+   "popis": "Dřív jsi napsal pár stránek denně a každou sis přečetl. AI dnes za hodinu natiskne víc než ty za měsíc – a někde v tom stohu je chyba, která zní stejně přesvědčivě jako všechno ostatní. Nech aspoň stroj kontrolovat jiným strojem a to podstatné si přečti sám. Tisknout umí AI. Ručíš stále ty.\n\n#shorts #AI #odpovědnost",
+   "stitky": [
+    "AI",
+    "umělá inteligence",
+    "ověřování",
+    "odpovědnost",
+    "kritické myšlení"
+   ]
+  },
+  "en": {
+   "soubor": "17-the-printer-nobody-reads-EN.mp4",
+   "nazev": "The printer nobody reads 🖨️ Who vouches for AI's text?",
+   "popis": "You used to write a few pages a day and read every one. Now AI prints more in an hour than you wrote in a month – and somewhere in that stack is a mistake that sounds just as convincing as everything else. At least let another machine check the machine, and read what matters yourself. AI can print. You're still the one who vouches for it.\n\n#shorts #AI #responsibility",
+   "stitky": [
+    "AI",
+    "artificial intelligence",
+    "verification",
+    "responsibility",
+    "critical thinking"
+   ]
+  },
+  "es": {
+   "soubor": "17-la-impresora-que-nadie-lee-ES.mp4",
+   "nazev": "La impresora que nadie lee 🖨️ ¿Quién responde por el texto de la IA?",
+   "popis": "Antes escribías unas pocas páginas al día y leías cada una. Hoy la IA imprime en una hora más de lo que tú escribías en un mes, y en algún lugar de esa pila hay un error que suena tan convincente como todo lo demás. Al menos deja que otra máquina revise a la máquina y lo importante, léelo tú. Imprimir lo hace la IA. Quien responde sigues siendo tú.\n\n#shorts #IA #responsabilidad",
+   "stitky": [
+    "IA",
+    "inteligencia artificial",
+    "verificación",
+    "responsabilidad",
+    "pensamiento crítico"
+   ]
+  },
+  "hi": {
+   "soubor": "17-woh-printer-jise-koi-nahin-padhta-HI.mp4",
+   "nazev": "वह प्रिंटर जिसे कोई नहीं पढ़ता 🖨️ AI के टेक्स्ट की ज़िम्मेदारी किसकी?",
+   "popis": "पहले आप दिन में कुछ पन्ने लिखते थे और हर पन्ना पढ़ते थे। आज AI एक घंटे में उतना छाप देता है जितना आप महीने में लिखते थे – और उस ढेर में कहीं एक गलती है जो बाकी सब जितनी ही भरोसेमंद लगती है। कम से कम मशीन की जाँच दूसरी मशीन से करवाइए, और ज़रूरी चीज़ें खुद पढ़िए। छापना AI का काम है। ज़िम्मेदारी अब भी आपकी है।\n\n#shorts #AI #responsibility",
+   "stitky": [
+    "AI",
+    "आर्टिफ़िशियल इंटेलिजेंस",
+    "जाँच",
+    "ज़िम्मेदारी",
+    "क्रिटिकल थिंकिंग"
+   ]
+  },
+  "pt": {
+   "soubor": "17-a-impressora-que-ninguem-le-PT.mp4",
+   "nazev": "A impressora que ninguém lê 🖨️ Quem responde pelo texto da IA?",
+   "popis": "Antes você escrevia algumas páginas por dia e lia cada uma. Hoje a IA imprime em uma hora mais do que você escrevia em um mês – e em algum lugar dessa pilha tem um erro que soa tão convincente quanto todo o resto. Pelo menos deixe outra máquina conferir a máquina e leia você mesmo o que importa. Imprimir, a IA faz. Quem responde ainda é você.\n\n#shorts #IA #responsabilidade",
+   "stitky": [
+    "IA",
+    "inteligência artificial",
+    "verificação",
+    "responsabilidade",
+    "pensamento crítico"
+   ]
+  }
+ }
+}
